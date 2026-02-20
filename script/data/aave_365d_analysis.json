@@ -1,0 +1,370 @@
+{
+  "source": "etherscan_logs",
+  "lookback_days": 365,
+  "from_block": 21868205,
+  "to_block": 24496205,
+  "fetched_events": 16697,
+  "analyzed_events": 16697,
+  "assumptions": {
+    "price_mode": "aave_oracle",
+    "base_currency_unit": 100000000,
+    "penalty_bps": 500,
+    "liq_slippage_bps": 200,
+    "mev_bps": 80,
+    "shield_fee_bps": 50,
+    "shield_slippage_bps": 30,
+    "shield_gas_multiplier_milli": 350
+  },
+  "total_debt_usd_6": 1134964476895610,
+  "total_penalty_usd_6": 56748223844781,
+  "total_liq_slippage_usd_6": 22699289537912,
+  "total_mev_usd_6": 9079715815165,
+  "total_gas_liq_usd_6": 6075709252794,
+  "total_vault_fees_usd_6": 5674822384478,
+  "total_shield_slippage_usd_6": 3404893430687,
+  "total_gas_shield_usd_6": 2126498238478,
+  "total_liquidation_cost_usd_6": 94602938450652,
+  "total_shield_cost_usd_6": 11206214053643,
+  "value_created_usd_6": 83396724397009,
+  "x_penalty_avoided_usd_6": 56748223844781,
+  "y_gas_saved_usd_6": 3949211014316,
+  "slippage_saved_usd_6": 19294396107225,
+  "z_net_gain_usd_6": 63110794528201,
+  "fee_lt_value_created": true,
+  "avg_savings_per_event_usd_6": 4994713086,
+  "savings_percentage": 88.15,
+  "generated_at": "2026-02-20T08:07:25.271499+00:00",
+  "monthly_breakdown": [
+    {
+      "month": "2025-02",
+      "events": 1259,
+      "debt_usd_6": 108593034686280,
+      "liq_cost_usd_6": 8512335557607,
+      "shield_cost_usd_6": 883471875717,
+      "savings_usd_6": 7628863681889
+    },
+    {
+      "month": "2025-03",
+      "events": 2547,
+      "debt_usd_6": 68545363791966,
+      "liq_cost_usd_6": 5457361780742,
+      "shield_cost_usd_6": 587151102075,
+      "savings_usd_6": 4870210678667
+    },
+    {
+      "month": "2025-04",
+      "events": 2444,
+      "debt_usd_6": 93923779301023,
+      "liq_cost_usd_6": 7455940424985,
+      "shield_cost_usd_6": 796850208235,
+      "savings_usd_6": 6659090216750
+    },
+    {
+      "month": "2025-05",
+      "events": 153,
+      "debt_usd_6": 4879294567989,
+      "liq_cost_usd_6": 394647509722,
+      "shield_cost_usd_6": 43956243241,
+      "savings_usd_6": 350691266482
+    },
+    {
+      "month": "2025-06",
+      "events": 325,
+      "debt_usd_6": 8362837797584,
+      "liq_cost_usd_6": 721916997342,
+      "shield_cost_usd_6": 91268179576,
+      "savings_usd_6": 630648817766
+    },
+    {
+      "month": "2025-07",
+      "events": 181,
+      "debt_usd_6": 3569811426045,
+      "liq_cost_usd_6": 407533497960,
+      "shield_cost_usd_6": 73739363763,
+      "savings_usd_6": 333794134196
+    },
+    {
+      "month": "2025-08",
+      "events": 335,
+      "debt_usd_6": 27041292015083,
+      "liq_cost_usd_6": 2287570478606,
+      "shield_cost_usd_6": 278752731621,
+      "savings_usd_6": 2008817746985
+    },
+    {
+      "month": "2025-09",
+      "events": 298,
+      "debt_usd_6": 19677732121716,
+      "liq_cost_usd_6": 1602684870932,
+      "shield_cost_usd_6": 181159474877,
+      "savings_usd_6": 1421525396055
+    },
+    {
+      "month": "2025-10",
+      "events": 1199,
+      "debt_usd_6": 150565246113211,
+      "liq_cost_usd_6": 12834559875635,
+      "shield_cost_usd_6": 1586186706487,
+      "savings_usd_6": 11248373169148
+    },
+    {
+      "month": "2025-11",
+      "events": 1971,
+      "debt_usd_6": 235239241344075,
+      "liq_cost_usd_6": 19060373395765,
+      "shield_cost_usd_6": 2131013330577,
+      "savings_usd_6": 16929360065188
+    },
+    {
+      "month": "2025-12",
+      "events": 216,
+      "debt_usd_6": 9820097854054,
+      "liq_cost_usd_6": 837532590557,
+      "shield_cost_usd_6": 103608518112,
+      "savings_usd_6": 733924072445
+    },
+    {
+      "month": "2026-01",
+      "events": 1635,
+      "debt_usd_6": 134880827210255,
+      "liq_cost_usd_6": 11260793915739,
+      "shield_cost_usd_6": 1338077905351,
+      "savings_usd_6": 9922716010388
+    },
+    {
+      "month": "2026-02",
+      "events": 4134,
+      "debt_usd_6": 269865918666329,
+      "liq_cost_usd_6": 23769687555061,
+      "shield_cost_usd_6": 3110978414011,
+      "savings_usd_6": 20658709141050
+    }
+  ],
+  "sample_events": [
+    {
+      "tx_hash": "0xa3e273f414fbcad2991e65b54ca0c3202a6e671deba3ec41b452cfa1433b86fc",
+      "timestamp": 1771561487,
+      "debt_asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt_usd_6": 2637870,
+      "liq_total_usd_6": 246681,
+      "shield_total_usd_6": 35427,
+      "savings_usd_6": 211254
+    },
+    {
+      "tx_hash": "0x156b8bbbb94699d13c061120c22c76327198e3952d56b63c9f9e019a3633e86f",
+      "timestamp": 1771517267,
+      "debt_asset": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+      "debt_usd_6": 103271410,
+      "liq_total_usd_6": 8407568,
+      "shield_total_usd_6": 949511,
+      "savings_usd_6": 7458058
+    },
+    {
+      "tx_hash": "0x156b8bbbb94699d13c061120c22c76327198e3952d56b63c9f9e019a3633e86f",
+      "timestamp": 1771517267,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 250167044,
+      "liq_total_usd_6": 19865428,
+      "shield_total_usd_6": 2124676,
+      "savings_usd_6": 17740752
+    },
+    {
+      "tx_hash": "0xe3e8fef0f3de59cecda5c3bed371377041e3b5e63a6f9208df487f924e377652",
+      "timestamp": 1771510511,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 1000193471,
+      "liq_total_usd_6": 127203759,
+      "shield_total_usd_6": 25217582,
+      "savings_usd_6": 101986177
+    },
+    {
+      "tx_hash": "0x41f79d964ff3072f400331010155ce788a41997a568db528bbfbecb0d86969a8",
+      "timestamp": 1771508447,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 8667639919,
+      "liq_total_usd_6": 676211742,
+      "shield_total_usd_6": 69388659,
+      "savings_usd_6": 606823083
+    },
+    {
+      "tx_hash": "0x9f57fa979adc8bd47df30535cecdb21e8e7d5b9fabbb9480327a2cea3c8a1075",
+      "timestamp": 1771454555,
+      "debt_asset": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+      "debt_usd_6": 3638077,
+      "liq_total_usd_6": 344511,
+      "shield_total_usd_6": 50364,
+      "savings_usd_6": 294147
+    },
+    {
+      "tx_hash": "0xc96091358883d7792a799964b0f6e849d2d43176762f57afa44e6d483d464f11",
+      "timestamp": 1771440395,
+      "debt_asset": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "debt_usd_6": 160935166221,
+      "liq_total_usd_6": 23568057538,
+      "shield_total_usd_6": 5142771430,
+      "savings_usd_6": 18425286108
+    },
+    {
+      "tx_hash": "0x4a95bbf30fb3dacf4487925b198b28d233f947fc12168c78d108640fc390cd1b",
+      "timestamp": 1771431587,
+      "debt_asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "debt_usd_6": 1058420,
+      "liq_total_usd_6": 1352096,
+      "shield_total_usd_6": 452806,
+      "savings_usd_6": 899290
+    },
+    {
+      "tx_hash": "0xc8706b1f2532002bdb416a8e9f62d5268c50477c7f12d96cb881affd50cec43e",
+      "timestamp": 1771350479,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 1060577,
+      "liq_total_usd_6": 1721341,
+      "shield_total_usd_6": 582000,
+      "savings_usd_6": 1139341
+    },
+    {
+      "tx_hash": "0xd1cbc47f55cf2a1e7ff3c137b355e6563b9769b1755a75be8e1473352953a62b",
+      "timestamp": 1771305671,
+      "debt_asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt_usd_6": 3634004,
+      "liq_total_usd_6": 329522,
+      "shield_total_usd_6": 45196,
+      "savings_usd_6": 284325
+    },
+    {
+      "tx_hash": "0x9b0d5fb54706183ca1649a1afba3835ab7c9a76aa43823df0731d149608dc44a",
+      "timestamp": 1771270271,
+      "debt_asset": "0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+      "debt_usd_6": 1246102330,
+      "liq_total_usd_6": 97288649,
+      "shield_total_usd_6": 10001252,
+      "savings_usd_6": 87287397
+    },
+    {
+      "tx_hash": "0x4d39a8b56a2b08193321bd1b9eab55488d57a60853d23197abc28912c2d2513a",
+      "timestamp": 1771267223,
+      "debt_asset": "0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+      "debt_usd_6": 1115858426,
+      "liq_total_usd_6": 140864308,
+      "shield_total_usd_6": 27766440,
+      "savings_usd_6": 113097868
+    },
+    {
+      "tx_hash": "0x3488ce67e279e93d2adebcaf2119342d9545fb3dacb10f9cef82b4fcf1b8ae5c",
+      "timestamp": 1771267175,
+      "debt_asset": "0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+      "debt_usd_6": 1972159,
+      "liq_total_usd_6": 210029,
+      "shield_total_usd_6": 35447,
+      "savings_usd_6": 174582
+    },
+    {
+      "tx_hash": "0x8ef162c6cd7d9d1573edbeb91ac887afdcb02c64c9d9fce6901021fe4b62fb6c",
+      "timestamp": 1771267163,
+      "debt_asset": "0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+      "debt_usd_6": 1478497700,
+      "liq_total_usd_6": 146740349,
+      "shield_total_usd_6": 22824116,
+      "savings_usd_6": 123916232
+    },
+    {
+      "tx_hash": "0x837a9b337a32c5666986d234a79747c4b0d16798875146947a402fee5672141f",
+      "timestamp": 1771267103,
+      "debt_asset": "0x111111111117dc0aa78b770fa6a738034120c302",
+      "debt_usd_6": 51961628,
+      "liq_total_usd_6": 4143476,
+      "shield_total_usd_6": 447357,
+      "savings_usd_6": 3696119
+    },
+    {
+      "tx_hash": "0x73c835dc5741ca67539ac515193da9896e599b8f2de661a826e3ef658f783d5f",
+      "timestamp": 1771267103,
+      "debt_asset": "0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+      "debt_usd_6": 657884604,
+      "liq_total_usd_6": 51374435,
+      "shield_total_usd_6": 5283879,
+      "savings_usd_6": 46090556
+    },
+    {
+      "tx_hash": "0xc5fed01b17f2c1144d333ef503f921c68509d1c9f4724b0aa6c388804db5378f",
+      "timestamp": 1771255907,
+      "debt_asset": "0x514910771af9ca656af840dff83e8264ecf986ca",
+      "debt_usd_6": 3944211360,
+      "liq_total_usd_6": 307707089,
+      "shield_total_usd_6": 31574202,
+      "savings_usd_6": 276132887
+    },
+    {
+      "tx_hash": "0xaaaea96bf85454ca64f0a21e2019290e4387668784caf4c6d43b352ea82dd852",
+      "timestamp": 1771244867,
+      "debt_asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "debt_usd_6": 16339637,
+      "liq_total_usd_6": 1450463,
+      "shield_total_usd_6": 192307,
+      "savings_usd_6": 1258156
+    },
+    {
+      "tx_hash": "0xefcf3f151543434bca7be8cde3a2e750db38cce88ab1b4f09a56f23436a7a64d",
+      "timestamp": 1771180871,
+      "debt_asset": "0x6b175474e89094c44da98b954eedeac495271d0f",
+      "debt_usd_6": 4058567,
+      "liq_total_usd_6": 385217,
+      "shield_total_usd_6": 56496,
+      "savings_usd_6": 328721
+    },
+    {
+      "tx_hash": "0x8e021303157081828bc73c8e1762dc32bddc1633816bd3c1a8222a59846c97fb",
+      "timestamp": 1771177667,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 1337149,
+      "liq_total_usd_6": 184648,
+      "shield_total_usd_6": 38820,
+      "savings_usd_6": 145828
+    },
+    {
+      "tx_hash": "0xec6caa57d31b6d5ffcabc393be4dc3212c0fc1a67c3277c568de206b3b4257b1",
+      "timestamp": 1771177547,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 1513336467,
+      "liq_total_usd_6": 118078120,
+      "shield_total_usd_6": 12119948,
+      "savings_usd_6": 105958172
+    },
+    {
+      "tx_hash": "0x7495a7e303fb7e351b583179ebe785cad9c395fc1c0df9b4ab69387493b51c28",
+      "timestamp": 1771177547,
+      "debt_asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt_usd_6": 10295482100,
+      "liq_total_usd_6": 803095016,
+      "shield_total_usd_6": 82380451,
+      "savings_usd_6": 720714565
+    },
+    {
+      "tx_hash": "0x1c2e278fd9b2554620b382728a40eeb4714726765aaf6170ac2926fe4155b3aa",
+      "timestamp": 1771162415,
+      "debt_asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "debt_usd_6": 1256668,
+      "liq_total_usd_6": 137703,
+      "shield_total_usd_6": 23942,
+      "savings_usd_6": 113761
+    },
+    {
+      "tx_hash": "0x7592060efde30011c5a8299cbdd9d4e23b90e8832171d400a145e774013857ef",
+      "timestamp": 1771126739,
+      "debt_asset": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "debt_usd_6": 1154761,
+      "liq_total_usd_6": 152806,
+      "shield_total_usd_6": 31195,
+      "savings_usd_6": 121611
+    },
+    {
+      "tx_hash": "0xfeb902381fcc16855658b7c45ed17ebbf7684b8600c2e27b4b163dfca951373a",
+      "timestamp": 1771118495,
+      "debt_asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "debt_usd_6": 1656788634,
+      "liq_total_usd_6": 129283567,
+      "shield_total_usd_6": 13273228,
+      "savings_usd_6": 116010339
+    }
+  ]
+}
